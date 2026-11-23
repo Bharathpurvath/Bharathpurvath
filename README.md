@@ -1,70 +1,41 @@
-# Hi, I'm Bharath B
+# Bharath B | Freelance Web Developer & Founder
 
-### Junior Software Developer | React | JavaScript | Python
+**Freelance Web Developer and Founder based in Chennai, Tamil Nadu, India**
 
-I build practical web applications and automation tools, with an interest in full stack development, APIs, and software quality.
+I build responsive websites and practical web applications using React, JavaScript, Python, HTML, CSS and SQL. I focus on turning clear requirements into usable interfaces and dependable application workflows.
 
-- Building responsive user interfaces with React
-- Developing backend APIs with Python and Node.js
-- Working with SQL databases and browser storage
-- Learning by shipping projects and improving them through feedback
+## Technical focus
 
-## Technical Skills
+- **Frontend:** React, JavaScript, HTML, CSS
+- **Backend and data:** Python, SQL
+- **Web development:** Responsive websites, web applications, API-connected workflows
+- **Tools:** Git, GitHub, VS Code
 
-**Languages:** Python, JavaScript, SQL, HTML, CSS
+## Selected projects
 
-**Frontend:** React, Tailwind CSS, HTML5, CSS3
+### ApplyFlow
+A job application tracking web application for organizing roles, companies, application stages and follow-ups.
 
-**Backend:** FastAPI, Node.js, Express.js
+**[Live application](https://applyflow-frontend-g0fi.onrender.com/) · [Source code](https://github.com/Bharathpurvath/applyflow-job-tracker)**
 
-**Databases:** SQLite, MySQL
+### FileBuddy
+A browser-based file manager built with React, including file uploads, previews, search, downloads and IndexedDB persistence.
 
-**Tools:** Git, GitHub, VS Code, Vite, JIRA
+**[Live demo](https://lambent-chaja-765d34.netlify.app/) · [Source code](https://github.com/Bharathpurvath/filebuddy)**
 
-## Projects
+### Smart Farming IoT Dashboard
+A prototype that simulates sensor readings, stores them in SQLite and displays farm conditions through a web dashboard.
 
-### 1. FileBuddy
+**[Source code](https://github.com/Bharathpurvath/Bharath.B)**
 
-A responsive browser-based file manager built with React.
+### Personal portfolio
+My portfolio brings together web development work, technical projects and selected learning collections.
 
-- Drag-and-drop file uploads
-- Image previews, downloads, file removal, and search
-- Local persistence using IndexedDB
-- Responsive interface for desktop and mobile
-
-**[Live Demo](https://lambent-chaja-765d34.netlify.app/) · [Source Code](https://github.com/Bharathpurvath/filebuddy)**
-
-### 2. Smart Farming IoT Dashboard
-
-A smart-farming prototype that simulates sensor readings, stores them in SQLite, and displays farm conditions in a web dashboard. The current version uses simulated readings and is structured for a later ESP32 connection.
-
-- FastAPI backend with interactive API documentation
-- SQLite storage for sensor readings
-- Dashboard refreshes sensor cards and recent readings
-- Low-soil-moisture alert and simulated irrigation logic
-- Low-water safeguard for the simulated pump
-
-**[Source Code](https://github.com/Bharathpurvath/Bharath.B)**
-
-### 3. Personal Portfolio Website
-
-A responsive portfolio built with HTML and CSS, featuring an introduction, technical skills, selected projects, experience, and contact links.
-
-**[Live Portfolio](https://bharathpurvath.github.io/bharath-portfolio/) · [Source Code](https://github.com/Bharathpurvath/bharath-portfolio)**
-
-## Current Focus
-
-- Building full stack applications
-- Improving problem-solving and software development skills
-- Exploring AI-assisted development and automation
-- Creating projects that solve practical problems
+**[Portfolio](https://bharathpurvath.github.io/bharath-portfolio/) · [Professional biography](https://bharathpurvath.github.io/bharath-portfolio/about.html)**
 
 ## Connect
 
-- **GitHub:** [@Bharathpurvath](https://github.com/Bharathpurvath)
-- **LinkedIn:** [Bharath B](https://linkedin.com/in/bharath-b-3a0bb9207)
-- **X:** [@Bharath70145101](https://x.com/Bharath70145101)
+- **Portfolio:** https://bharathpurvath.github.io/bharath-portfolio/
+- **LinkedIn:** https://linkedin.com/in/bharath-b-3a0bb9207
+- **GitHub:** https://github.com/Bharathpurvath
 
----
-
-*Learn continuously. Build consistently. Improve through feedback.*
