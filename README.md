@@ -23,6 +23,11 @@ A browser-based file manager built with React, including file uploads, previews,
 
 **[Live demo](https://lambent-chaja-765d34.netlify.app/) · [Source code](https://github.com/Bharathpurvath/filebuddy)**
 
+### MAYAM
+A live site for small food businesses: a menu margin calculator, a menu engineering matrix and a sales leakage analyser that all run in the browser, with no signup and no data leaving the page.
+
+**[Live site](https://bharathpurvath.github.io/mayam/)**
+
 ### Smart Farming IoT Dashboard
 A prototype that simulates sensor readings, stores them in SQLite and displays farm conditions through a web dashboard.
 
@@ -38,4 +43,3 @@ My portfolio brings together web development work, technical projects and select
 - **Portfolio:** https://bharathpurvath.github.io/bharath-portfolio/
 - **LinkedIn:** https://linkedin.com/in/bharath-b-3a0bb9207
 - **GitHub:** https://github.com/Bharathpurvath
-
