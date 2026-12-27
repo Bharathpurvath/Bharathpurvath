@@ -1,45 +1,32 @@
-# Bharath B | Freelance Web Developer & Founder
+# Bharath B
 
-**Freelance Web Developer and Founder based in Chennai, Tamil Nadu, India**
+Editorial Support & QC at Straive, moving into data analysis. Chennai, India.
 
-I build responsive websites and practical web applications using React, JavaScript, Python, HTML, CSS and SQL. I focus on turning clear requirements into usable interfaces and dependable application workflows.
+Looking for data analyst, BI analyst, data QA and MIS reporting roles.
 
-## Technical focus
+## Skills
 
-- **Frontend:** React, JavaScript, HTML, CSS
-- **Backend and data:** Python, SQL
-- **Web development:** Responsive websites, web applications, API-connected workflows
-- **Tools:** Git, GitHub, VS Code
+- SQL, Python (pandas), Power BI
+- Also: JavaScript, React, FastAPI, Git
 
-## Selected projects
+## Data projects
 
-### ApplyFlow
-A job application tracking web application for organizing roles, companies, application stages and follow-ups.
+Personal, self-taught projects, not employer work.
 
-**[Live application](https://applyflow-frontend-g0fi.onrender.com/) · [Source code](https://github.com/Bharathpurvath/applyflow-job-tracker)**
+- **Editorial QC Tracker**: turns an editorial quality-check log into errors per 100 pages, rework hours and a ranked list of what to fix first. Simulated data. [Live](https://editorial-qc-tracker.streamlit.app/) · [Code](https://github.com/Bharathpurvath/editorial-qc-tracker)
+- **India remote data-analyst job market**: Python, SQL and Power BI over public job listings. [Dashboard](https://bharathpurvath.github.io/advanced-projects/india-data-analyst-job-market-capstone/reports/dashboard.html) · [All case studies](https://github.com/Bharathpurvath/advanced-projects)
+- **HDFS block-failure prediction**: gradient boosting on the public HDFS_v1 log benchmark, rebuilt from a 2023 internship project with public data only. [Live](https://hdfs-downtime-warning.streamlit.app/) · [Code](https://github.com/Bharathpurvath/hdfs-downtime-prediction)
 
-### FileBuddy
-A browser-based file manager built with React, including file uploads, previews, search, downloads and IndexedDB persistence.
+## Experience
 
-**[Live demo](https://lambent-chaja-765d34.netlify.app/) · [Source code](https://github.com/Bharathpurvath/filebuddy)**
+- Straive: Editorial Support & QC (2024 to present)
+- Zebronics: Quality Analyst, product testing
+- SL Lumax: Trainee, two months, 2023
 
-### MAYAM
-A live site for small food businesses: a menu margin calculator, a menu engineering matrix and a sales leakage analyser that all run in the browser, with no signup and no data leaving the page.
+## Other development work
 
-**[Live site](https://bharathpurvath.github.io/mayam/)**
+- [ApplyFlow](https://applyflow-frontend-g0fi.onrender.com/): job application tracker (React, FastAPI, SQLite)
 
-### Smart Farming IoT Dashboard
-A prototype that simulates sensor readings, stores them in SQLite and displays farm conditions through a web dashboard.
+## Contact
 
-**[Source code](https://github.com/Bharathpurvath/Bharath.B)**
-
-### Personal portfolio
-My portfolio brings together web development work, technical projects and selected learning collections.
-
-**[Portfolio](https://bharathpurvath.github.io/bharath-portfolio/) · [Professional biography](https://bharathpurvath.github.io/bharath-portfolio/about.html)**
-
-## Connect
-
-- **Portfolio:** https://bharathpurvath.github.io/bharath-portfolio/
-- **LinkedIn:** https://linkedin.com/in/bharath-b-3a0bb9207
-- **GitHub:** https://github.com/Bharathpurvath
+[LinkedIn](https://linkedin.com/in/bharath-b-3a0bb9207) · [Portfolio](https://bharathpurvath.github.io/bharath-portfolio/)
