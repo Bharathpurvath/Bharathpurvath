@@ -29,4 +29,4 @@ Personal, self-taught projects, not employer work.
 
 ## Contact
 
-[LinkedIn](https://linkedin.com/in/bharath-b-3a0bb9207) · [Portfolio](https://bharathpurvath.github.io/bharath-portfolio/)
+[LinkedIn](https://www.linkedin.com/in/bharath-b-data/) · [Portfolio](https://bharathpurvath.github.io/bharath-portfolio/)
